@@ -1,0 +1,276 @@
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.exe
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.deps.json
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.runtimeconfig.json
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.pdb
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.Core.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.IO.Pipelines.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.AssemblyReference.cache
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfoInputs.cache
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfo.cs
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.CoreCompileInputs.cache
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServe.5D7895FF.Up2Date
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\refint\SqlServerDocMcp.dll
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.pdb
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.genruntimeconfig.cache
+C:\Users\jcalderon\Desktop\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\ref\SqlServerDocMcp.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.exe
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.deps.json
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.runtimeconfig.json
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.pdb
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.Core.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.IO.Pipelines.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.AssemblyReference.cache
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfoInputs.cache
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfo.cs
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.CoreCompileInputs.cache
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServe.5D7895FF.Up2Date
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\refint\SqlServerDocMcp.dll
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.pdb
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.genruntimeconfig.cache
+C:\Users\mbarrios\Downloads\MCP\SQLServer MCP\SqlServerDocMcp\obj\Debug\net9.0\ref\SqlServerDocMcp.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.exe
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.deps.json
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.runtimeconfig.json
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\SqlServerDocMcp.pdb
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.AI.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Console.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Debug.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\ModelContextProtocol.Core.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.IO.Pipelines.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Net.ServerSentEvents.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\System.Text.Json.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.AssemblyReference.cache
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfoInputs.cache
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.AssemblyInfo.cs
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.csproj.CoreCompileInputs.cache
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServe.5D7895FF.Up2Date
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\refint\SqlServerDocMcp.dll
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.pdb
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\SqlServerDocMcp.genruntimeconfig.cache
+D:\ProyectosCEA\SQLServerMCP\SqlServerDocMcp\obj\Debug\net9.0\ref\SqlServerDocMcp.dll

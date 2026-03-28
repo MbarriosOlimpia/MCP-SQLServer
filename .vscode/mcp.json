@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "sqlserver-documentation": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/SqlServerDocMcp/SqlServerDocMcp.csproj",
+        "--no-build"
+      ],
+      "env": {
+        "SQL_SERVER": "OLSRVDESBDSQL01\DESBDCEASSQL",       
+        "SQL_DATABASE": "Ensenanza",
+        "SQL_TRUSTED_CONNECTION": "true"
+      }
+    }
+  }
+}
